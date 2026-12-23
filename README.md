@@ -46,15 +46,15 @@ Atuo principalmente em três frentes:
 Dashboard web que consolida os resultados de ações massivas de cobrança por carteira, permitindo acompanhar disparos, acordos, pagamentos e volumetria em uma única interface.
 
 - API por carteira com **cache em memória, retry e timeout** para consultas pesadas
-- Cobertura de 7 carteiras: Sascar, Verisure, Linx, TIM, Sem Parar (WhatsApp e E-mail) e Vivo
+- Cobertura de múltiplas carteiras, com canais de WhatsApp e E-mail
 - Front-end responsivo com gráficos, funil e mapa
 - Custo por canal centralizado em um único ponto de configuração
 
 `Node.js` · `Express` · `SQL Server` · `JavaScript` · `Chart.js`
 
-### 🤖 Automação Genesys Cloud — [genesys-automacao-](https://github.com/Guosorio/genesys-automacao-)
+### 🤖 Automação de Relatório de Pausas — [automacao-relatorio-pausas](https://github.com/Guosorio/automacao-relatorio-pausas)
 
-Automação RPA que exporta o relatório diário de pausas do Genesys Cloud e atualiza automaticamente a planilha que alimenta o dashboard.
+Automação RPA que exporta o relatório diário de pausas da plataforma de atendimento e atualiza automaticamente a planilha que alimenta o dashboard.
 
 - Login e exportação do relatório via **Playwright**
 - Atualização da aba `Base` com **xlwings**, validação de cabeçalho e conferência antes de salvar
@@ -63,12 +63,12 @@ Automação RPA que exporta o relatório diário de pausas do Genesys Cloud e at
 
 `Python` · `Playwright` · `xlwings` · `Excel`
 
-### 🧾 Gerador de Mailing Thopen — 🔒 *sistema interno (repositório privado)*
+### 🧾 Gerador de Mailing — 🔒 *sistema interno (repositório privado)*
 
 Sistema web e desktop usado pela operação para gerar mailings (Carteira, Quebras, CPC e CPCA), emitir relatórios operacionais e acompanhar os mailings importados.
 
 - Front-end **Flask + Waitress** com login, usuários e permissões
-- Histórico em SQLite, geração em segundo plano e envio automático ao OLOS
+- Histórico em SQLite, geração em segundo plano e envio automático ao sistema de importação
 - Consultas SQL validadas, filtros de estratégia e exportação em layout fixo de 57 colunas
 - Janela desktop em Tkinter usando o mesmo núcleo
 
