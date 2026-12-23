@@ -2,9 +2,9 @@
 
 # Gustavo Osório
 
-### Automação de Processos · Dados · Soluções Internas
+### Análise de Dados · Automação de Processos · Dashboards
 
-Transformo processos manuais em fluxos confiáveis, integro bases **SQL Server** a aplicações **Python** e **Node.js** e construo dashboards e automações que dão visibilidade e eficiência à operação.
+Uso dados para entender a operação, automatizo rotinas manuais e construo dashboards e soluções que apoiam decisões do dia a dia — conectando **SQL Server** a **Python**, **Node.js** e **Excel**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Guosorio-181717?logo=github&logoColor=white)](https://github.com/Guosorio)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -21,19 +21,19 @@ Transformo processos manuais em fluxos confiáveis, integro bases **SQL Server**
 
 ## 👋 Sobre mim
 
-Sou desenvolvedor focado em resolver problemas de operação com tecnologia. Gosto de entender o processo de ponta a ponta — da origem do dado à rotina da equipe — e entregar soluções simples de usar, documentadas e fáceis de manter.
+Atuo com **análise de dados e automação de processos**. Gosto de entender o processo de ponta a ponta — da origem do dado à rotina da equipe — para transformar rotinas manuais em fluxos confiáveis e transformar números soltos em informação útil para a gestão.
 
 Atuo principalmente em três frentes:
 
+- **Análise de Dados & Dashboards** — consultas SQL, consolidação de resultados e painéis que dão visibilidade à operação.
 - **Automação & RPA** — robôs e integrações que eliminam tarefas repetitivas, reduzem erros e liberam tempo da equipe.
-- **Dados & Dashboards** — consultas SQL, consolidação de resultados e painéis que transformam números soltos em visão de gestão.
-- **Aplicações internas & APIs** — sistemas web e desktop sob medida, feitos para o uso diário da operação.
+- **Soluções internas & APIs** — aplicações web e desktop sob medida para apoiar o dia a dia da operação.
 
 ## 🛠️ Tecnologias
 
 | Categoria | Ferramentas |
 | --- | --- |
-| **Linguagens** | Python · JavaScript · SQL |
+| **Linguagens & Consultas** | SQL · Python · JavaScript |
 | **Back-end & Dados** | Flask · Node.js · Express · SQL Server · SQLite |
 | **Automação** | Playwright · xlwings · Excel · integrações com sistemas web |
 | **Front-end & Visualização** | HTML · CSS · Chart.js |
@@ -76,13 +76,13 @@ Sistema web e desktop usado pela operação para gerar mailings (Carteira, Quebr
 
 ## 🎯 Como eu trabalho
 
-- **Entendo o processo antes de codar:** mapeio a dor da operação e o fluxo atual antes de propor a solução.
+- **Entendo o processo e os dados antes de construir:** mapeio a dor da operação, a origem das informações e o fluxo atual antes de propor a solução.
 - **Dados com segurança:** validação antes de gravar, backup e conferência de totais para não perder informação.
 - **Configuração limpa:** credenciais somente em `.env`, nunca no código ou no repositório.
 - **Documentação que ajuda:** cada projeto tem README com visão geral, configuração, uso e observações técnicas.
 
 ## 📬 Vamos conversar?
 
-Estou aberto a trocas sobre **automação de processos, dados, dashboards e desenvolvimento de soluções internas**.
+Estou aberto a trocas sobre **análise de dados, automação de processos, dashboards e melhoria de rotinas operacionais**.
 
 - GitHub: [@Guosorio](https://github.com/Guosorio)
